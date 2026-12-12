@@ -39,7 +39,7 @@ title: Home
     <div class="body"><div class="num">Make 8</div><h3>Denison in the Year 4005</h3><p>Curating 20 AI images of campus, from oil painting to a floating whale.</p></div>
   </a></li>
   <li class="make-card"><a href="{{ site.baseurl }}/makes/week10.html">
-    <div class="body"><div class="num">Make 9</div><h3>Shark Bot</h3><p>A game concept where an AI plays investor, and you decide whether to trust it.</p></div>
+    <div class="body"><div class="num">Make 9</div><h3>The AI Investor</h3><p>A Twine game where you pitch your own idea and negotiate with an AI investor.</p></div>
   </a></li>
   <li class="make-card"><a href="{{ site.baseurl }}/makes/week11.html">
     <img src="{{ site.baseurl }}/assets/images/week11/image1.png" alt="Infographic headline: The Labor Behind AI That Goes Unnoticed, with a 75% cobalt statistic">
