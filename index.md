@@ -10,6 +10,9 @@ title: Home
 
 <h2>Makes</h2>
 <ul class="make-grid">
+  <li class="make-card"><a href="{{ site.baseurl }}/makes/week01.html">
+    <div class="body"><div class="num">Make 1</div><h3>Reverse-Engineering Photogrammar</h3><p>Taking apart a map of 170,000 New Deal photos to see who made it and how.</p></div>
+  </a></li>
   <li class="make-card"><a href="{{ site.baseurl }}/makes/week03.html">
     <img src="{{ site.baseurl }}/assets/images/week03/image3.jpeg" alt="AI-generated image of me in a suit walking through a stadium tunnel">
     <div class="body"><div class="num">Make 2</div><h3>AI Selfie</h3><p>Reimagining my own photo with AI to ask what authenticity means.</p></div>
