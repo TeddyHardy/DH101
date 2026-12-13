@@ -56,7 +56,3 @@ Where AI helped draft writing, my attribution says so, and I revised the text be
 **Authorship and credit.** When AI writes a draft or draws an image, it's not always clear who the author is. In our group game, we credited Codex for the investor's rules and code. My rule for this site is simple: if AI produced it, the page says so.
 
 **Privacy and consent.** I only put my own face into image generators. Once a realistic AI image of a person exists, it's easy to share without context, so I labeled every AI image of myself as AI-generated.
-
----
-
-*Attribution: Claude helped me draft this page from my assignments and AI-use notes for the semester. I reviewed it to make sure every example is accurate.*
