@@ -39,14 +39,16 @@ Sources:
 
   - Amnesty International. *Powering Change or Business as Usual? Forced Evictions at Industrial Cobalt and Copper Mines in the Democratic Republic of the Congo.* Amnesty International, 2023.
 
-  - Initiative for Responsible Mining Assurance (IRMA). *Tenke Fungurume Mine assessment.* IRMA, \[year\].
+  - Initiative for Responsible Mining Assurance (IRMA). *Tenke Fungurume Mining audit.* IRMA, 2025.
 
   - International Energy Agency. *Global Critical Minerals Outlook 2025.* IEA, 2025.
 
-  - OECD. *Lithium: Enhancing Resilience Through Traceability.* OECD Publishing, \[year\].
+  - OECD. *Lithium: Enhancing Resilience Through Traceability.* OECD Publishing, 2026.
 
   - U.S. Geological Survey. *Mineral Commodity Summaries 2025.* U.S. Department of the Interior, 2025.
 
 ## Tools used
 
   - I used Canva to make my infographic
+
+- **License:** The infographic is my own design. Statistics come from the sources listed above, which belong to their publishers.

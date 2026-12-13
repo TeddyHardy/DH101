@@ -25,5 +25,6 @@ I used Chat GPT’s image generator for this GIF
 
 At first, I told the AI much more information than I intended, so I restarted to allow the AI to take more control
 
+- **License:** The GIF frames were generated with ChatGPT; under OpenAI's terms the output belongs to the user.
 
 [← Back to all makes]({{ site.baseurl }}/)

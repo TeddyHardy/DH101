@@ -41,5 +41,6 @@ I used AI to help generate locations of mining, water, and labor cites.
 > 
 > I used news articles and journalists to find evidence for my Research section
 
+- **License:** The map was made with Google My Maps (map data © Google). Locations and facts come from the news and research sources cited above, which belong to their publishers.
 
 [← Back to all makes]({{ site.baseurl }}/)

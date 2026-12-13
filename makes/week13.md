@@ -30,3 +30,5 @@ title: "Make 12: Futures of AI and Humanity"
 > I used Drucker’s article to help explain how a system that measures one thing can leave out important details
 > 
 > I used Chat GPT to help design me article, but told it what to write and where to write it.
+
+- **License:** The newspaper image was generated with ChatGPT; under OpenAI's terms the output belongs to the user. Northbank and its people are fictional.

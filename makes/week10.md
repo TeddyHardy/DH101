@@ -9,6 +9,12 @@ title: "Make 9: The AI Investor"
 
 ***A Twine game like Shark Tank: you pitch your own business idea to an AI investor and negotiate for a deal.***
 
+## Play the Game
+
+<p><a class="play-button" href="{{ site.baseurl }}/games/the-ai-investor.html">▶ Play The AI Investor</a></p>
+
+<iframe src="{{ site.baseurl }}/games/the-ai-investor.html" title="The AI Investor, a Twine game where you pitch a business idea to an AI investor" width="100%" height="720" style="border:1px solid #ccc;border-radius:6px" loading="lazy"></iframe>
+
 ## Design Statement
 
 We wanted to make something like Shark Tank where everyone who plays gets to pitch a different idea. The first thing you see in The AI Investor is a blank pitch card. You get to name the business and decide what somebody would buy. Someone could pitch a car detailing service, and the next person could pitch a place to get food on campus after midnight. Both founders have to answer the same opening question. Who would spend their own money on this, and why?
@@ -54,3 +60,5 @@ One thing we’d like to try is letting another person read the same pitch and m
 - **Tools:** Twine, Codex
 - **What AI generated:** Codex suggested the investor's opening question ("who would actually pay?") and the negotiation rules, and it built the Twine game. The investor in the game follows those fixed rules; no live AI model reads your pitch.
 - **What we created or decided:** the Shark Tank concept, which of Codex's suggestions to keep, playtesting, and our design and artist statements.
+
+- **License:** Made with Twine (free, open source, GPL-3.0) and the SugarCube story format (BSD license). The game and statements were created by our team with help from Codex as described above.

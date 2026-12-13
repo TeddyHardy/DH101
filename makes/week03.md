@@ -51,5 +51,6 @@ Second Image: It took the generated image of me and put me in a stadium tunnel, 
 
 In the first AI generated image, I had it tone my skin and fix my hair. In the second AI generated image, I had it relocate me to a stadium and make me look even more professional.
 
+- **License:** The AI images were generated with ChatGPT; under OpenAI's terms the output belongs to the user, so I claim no copyright beyond that. The original photo is my own.
 
 [← Back to all makes]({{ site.baseurl }}/)

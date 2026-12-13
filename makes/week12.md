@@ -85,3 +85,5 @@ My responsibility is to use AI on purpose, not out of habit. I’ll keep using A
 - **What I checked:** that planned facilities are labeled as company estimates, and that the Burj Khalifa volume is labeled as an estimate.
 
 I used Company sustainability reports to support my data.
+
+- **License:** The interactive page uses Leaflet (open source, BSD-2-Clause) and Esri basemap tiles (© Esri, HERE, Garmin, © OpenStreetMap contributors). Water figures come from the sources listed above, which belong to their publishers.

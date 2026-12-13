@@ -55,4 +55,6 @@ Machines change the scale and the kind of seeing. A neural network compares all 
 - **What I checked:** that the facts about the data, tools and team matched the sources below.
 - **Sources:** Arnold, Ayers, Madron, Nelson & Tilton, "Visualizing a Large Spatiotemporal Collection of Historic Photography with a Generous Interface" (arXiv, 2020); Yale DH Lab, "Photogrammar" project page; Tilton, Arnold & Leonard, "Photogrammar: Organizing Visual Culture through Geography, Text Mining, and Statistical Analysis" (DH2014 abstract).
 
+- **License:** All Photogrammar photographs come from the Library of Congress FSA/OWI collection and are in the public domain (U.S. government work). My answers and reflection are my own writing.
+
 [← Back to all makes]({{ site.baseurl }}/)

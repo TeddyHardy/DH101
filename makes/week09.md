@@ -87,4 +87,6 @@ I did feel overwhelmed at times, because every prompt kept generating something 
 - **Base image:** photo of Denison University campus, found online
 - **Writing help:** Claude helped with the writing of my process documentation and artist statement, which I revised.
 
+- **License:** The base photo of Denison's campus was found online and belongs to its photographer; I use it here for educational purposes. The edited images were generated with ChatGPT; under OpenAI's terms the output belongs to the user.
+
 [← Back to all makes]({{ site.baseurl }}/)

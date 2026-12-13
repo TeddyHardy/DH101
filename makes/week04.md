@@ -23,4 +23,6 @@ This project made me realize that AI cannot generate its own comic or story on i
 - **What I created or decided:** the character T-Rex Teddy, the story, what happens in each panel, what the villain looks like, and the panel order. I described the comic panel by panel to get the story I wanted.
 - **Writing:** my commentary is my own.
 
+- **License:** The comic images were generated with ChatGPT; under OpenAI's terms the output belongs to the user. The story and commentary are my own.
+
 [← Back to all makes]({{ site.baseurl }}/)
