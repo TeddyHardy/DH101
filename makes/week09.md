@@ -85,6 +85,6 @@ I did feel overwhelmed at times, because every prompt kept generating something 
 
 - **Tool:** ChatGPT image generator
 - **Base image:** photo of Denison University campus, found online
-- **Writing help:** Claude helped me draft my process documentation and artist statement, which I revised.
+- **Writing help:** Claude helped with the writing of my process documentation and artist statement, which I revised.
 
 [← Back to all makes]({{ site.baseurl }}/)

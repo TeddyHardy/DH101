@@ -56,7 +56,7 @@ Voyant treats meaning as something measured. It believes that a word matters if 
 
 **ChatGPT:** generated the rhetorical analysis of the story shown above.
 
-**Claude:** helped me interpret Voyant's collocates and draft my reflection, which I revised.
+**Claude:** helped me interpret Voyant's collocates and helped with my reflection, which I revised.
 
 
 [← Back to all makes]({{ site.baseurl }}/)

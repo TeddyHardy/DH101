@@ -69,6 +69,6 @@ A different network structure would tell a different story. If I had organized t
 
 - **Tools:** Kumu (interactive network), Python/matplotlib (static image of the same data)
 - **Sources:** Amnesty International, *This Is What We Die For* (2016); AP reporting on Microsoft's Iowa data centers (2023); Data Center Dynamics on xAI's Tesla Megapacks (2025); SQM and LG Energy Solution supply agreement (2023); reporting on Spruce Pine high-purity quartz (2024)
-- **AI help:** Claude helped me research the supply chain connections, build the network data and visualization, and draft my analysis and artist statement, which I reviewed and revised.
+- **AI help:** Claude helped me research the supply chain connections, build the network data and visualization, and write my analysis and artist statement, which I reviewed and revised.
 
 [← Back to all makes]({{ site.baseurl }}/)

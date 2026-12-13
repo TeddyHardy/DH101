@@ -12,7 +12,7 @@ AI was part of almost every Make this semester, sometimes as the thing I was stu
 |---|---|---|
 | **ChatGPT / GPT Image** | Generating images from my photos and descriptions | Make 2 (Selfie), Make 3 (Comic), Make 4 (GIF), Make 8 (Generator), Make 12 (Newspaper) |
 | **ChatGPT (text)** | A rhetorical reading of "The Tell-Tale Heart" to compare with Voyant | Make 5 |
-| **Claude** | Researching sources, drafting and editing writing, building data files and interactive pages, and updating this website on GitHub | Makes 1, 5, 6, 7, 8, 11 and this site |
+| **Claude** | Researching sources, helping with writing, building data files and interactive pages, and updating this website on GitHub | Makes 1, 5, 6, 7, 8, 11 and this site |
 | **Codex** | Suggesting the investor's opening question and negotiation rules, and building our Twine game | Make 9 (group project) |
 | **Grammarly** | Checking spelling and grammar | Make 6 |
 
@@ -40,10 +40,10 @@ Many articles say cobalt is in every AI chip. When I researched it, that turned 
 Every Make page ends with an **Attribution** section that separates my work from AI's. In general:
 
 - **I decided:** the topic and focus of each Make, the prompts, which outputs to keep or reject, the final design choices, and my reflections and opinions.
-- **AI did:** generated images, drafted or edited some writing, helped research and organize data, and wrote code for interactive pages and this site.
+- **AI did:** generated images, helped with some writing, helped research and organize data, and wrote code for interactive pages and this site.
 - **I checked:** facts against the original sources, AI-generated numbers against the articles they came from, and AI images against what I actually asked for.
 
-Where AI helped draft writing, my attribution says so, and I revised the text before publishing it.
+Where AI helped with my writing, my attribution says so, and I revised the text before publishing it.
 
 ## Limits, Bias and Ethics
 
@@ -53,6 +53,6 @@ Where AI helped draft writing, my attribution says so, and I revised the text be
 
 **AI has a physical cost.** Kate Crawford's *Atlas of AI* argues that AI is built on extraction: minerals, water, energy and hidden human labor. My Makes on mining, labor and data center water use showed me that every prompt I send connects to that chain. In my Make 11 reflection, I estimated how much water my own AI use might take, and I decided to batch my questions and skip AI for simple lookups.
 
-**Authorship and credit.** When AI writes a draft or draws an image, it's not always clear who the author is. In our group game, we credited Codex for the investor's rules and code. My rule for this site is simple: if AI produced it, the page says so.
+**Authorship and credit.** When AI helps write something or draws an image, it's not always clear who the author is. In our group game, we credited Codex for the investor's rules and code. My rule for this site is simple: if AI produced it, the page says so.
 
 **Privacy and consent.** I only put my own face into image generators. Once a realistic AI image of a person exists, it's easy to share without context, so I labeled every AI image of myself as AI-generated.

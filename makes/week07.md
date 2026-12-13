@@ -35,7 +35,7 @@ What surprised me the most was that the “cloud” can is very physical and use
 
 I used AI to help generate locations of mining, water, and labor cites.
 
-> Claude helped draft my Research Documentation and Artist Statement, which I revised in my own words. I used Grammarly to check for mistakes.
+> Claude helped with the writing of my Research Documentation and Artist Statement, which I revised in my own words. I used Grammarly to check for mistakes.
 > 
 > I used Google My Maps to create my final map of each of these sites.
 > 
