@@ -37,13 +37,12 @@ Many articles say cobalt is in every AI chip. When I researched it, that turned 
 
 ## Who Did What
 
-Every Make page ends with an **Attribution** section that separates my work from AI's. In general:
+Every Make page ends with an **Attribution** section listing tools, sources and licenses, with a link back to this page. In general:
 
 - **I decided:** the topic and focus of each Make, the prompts, which outputs to keep or reject, the final design choices, and my reflections and opinions.
-- **AI did:** generated images, helped with some writing, helped research and organize data, and wrote code for interactive pages and this site.
 - **I checked:** facts against the original sources, AI-generated numbers against the articles they came from, and AI images against what I actually asked for.
 
-Where AI helped with my writing, my attribution says so, and I revised the text before publishing it.
+Where AI helped with my writing, I revised the text before publishing it.
 
 ## Limits, Bias and Ethics
 
