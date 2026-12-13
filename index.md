@@ -8,6 +8,11 @@ title: Home
   <p>This site will document my critical making this semester.</p>
 </div>
 
+<nav class="home-links" aria-label="Site sections">
+  <a href="{{ site.baseurl }}/how-i-use-ai/">How I Use AI</a>
+  <a href="{{ site.baseurl }}/accessibility/">Accessibility</a>
+</nav>
+
 <h2>Makes</h2>
 <ul class="make-grid">
   <li class="make-card"><a href="{{ site.baseurl }}/makes/week01.html">

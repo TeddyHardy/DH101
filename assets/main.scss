@@ -29,3 +29,7 @@ body { background: #fafafa; color: #222; }
 .make-card .num { font-size: .75rem; text-transform: uppercase; letter-spacing: 1px; color: $brand-color; font-weight: 700; }
 .make-card h3 { margin: 4px 0 6px; font-size: 1.15rem; }
 .make-card p { margin: 0; font-size: .92rem; color: #555; }
+
+.home-links { display:flex; flex-wrap:wrap; gap:12px; margin:0 0 28px; }
+.home-links a { display:inline-block; padding:10px 18px; border:2px solid #b3122a; border-radius:999px; color:#b3122a; font-weight:600; text-decoration:none; }
+.home-links a:hover, .home-links a:focus { background:#b3122a; color:#fff; }
