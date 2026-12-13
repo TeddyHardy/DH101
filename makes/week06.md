@@ -56,7 +56,7 @@ Voyant treats meaning as something measured. It believes that a word matters if 
 
 **ChatGPT:** generated the rhetorical analysis of the story shown above.
 
-**Claude:** helped me interpret Voyant's collocates and helped with my reflection, which I revised.
+**AI use:** see my [How I Use AI]({{ site.baseurl }}/how-i-use-ai/) page.
 
 - **License:** "The Tell-Tale Heart" (1843) by Edgar Allan Poe is in the public domain (via Project Gutenberg). Voyant Tools is free, open-source software; the screenshots show its output for this text.
 

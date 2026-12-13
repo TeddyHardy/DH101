@@ -51,7 +51,7 @@ Machines change the scale and the kind of seeing. A neural network compares all 
 ## Attribution & AI Use
 
 - **Project studied:** [Photogrammar](https://photogrammar.org/) (Yale University and the University of Richmond)
-- **AI help:** Claude researched articles about how Photogrammar was built and helped with my answers to the five questions. I rewrote the answers and the reflection in my own words.
+- **AI use:** see my [How I Use AI]({{ site.baseurl }}/how-i-use-ai/) page.
 - **What I checked:** that the facts about the data, tools and team matched the sources below.
 - **Sources:** Arnold, Ayers, Madron, Nelson & Tilton, "Visualizing a Large Spatiotemporal Collection of Historic Photography with a Generous Interface" (arXiv, 2020); Yale DH Lab, "Photogrammar" project page; Tilton, Arnold & Leonard, "Photogrammar: Organizing Visual Culture through Geography, Text Mining, and Statistical Analysis" (DH2014 abstract).
 

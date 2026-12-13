@@ -79,8 +79,7 @@ My responsibility is to use AI on purpose, not out of habit. I’ll keep using A
 
 **Tools and Resources**
 
-- **Claude:** researched water-use figures and sources, and built the interactive page (map, chart and Burj Khalifa slider).
-- **ChatGPT:** helped with the design of my website.
+- **AI use:** see my [How I Use AI]({{ site.baseurl }}/how-i-use-ai/) page.
 - **What I did:** chose Track B and the focus on water, came up with the Burj Khalifa slider idea, checked the figures against the sources, and wrote my research documentation and reflection.
 - **What I checked:** that planned facilities are labeled as company estimates, and that the Burj Khalifa volume is labeled as an estimate.
 
