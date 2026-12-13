@@ -16,4 +16,11 @@ Using this panel-by-panel format, I was able to see much more of what I wanted r
 This project made me realize that AI cannot generate its own comic or story on its own, it needs you to describe what you want for a better result. The plot of the story cannot be decided without a human telling the AI what to do. If I was not there to intervene, the story would have turned out completely different.
 
 
+## Attribution & AI Use
+
+- **Tool:** ChatGPT image generator
+- **What AI generated:** all of the comic's artwork and the caption text inside the panels. In its first version, it also invented its own villain and plot, which I rejected.
+- **What I created or decided:** the character T-Rex Teddy, the story, what happens in each panel, what the villain looks like, and the panel order. I described the comic panel by panel to get the story I wanted.
+- **Writing:** my commentary is my own.
+
 [← Back to all makes]({{ site.baseurl }}/)

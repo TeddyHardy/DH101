@@ -47,3 +47,12 @@ What makes it hard is that the map dots don’t show how the subjects were chose
 In Photogrammar, the making happens in layers. First, the government photographers made the images, choosing what to shoot and how they wanted to frame it. Then archivists made order out of the collection by adding captions and sorting the photos into different categories. Finally, the Yale team made a new way to experience the archive. They cleaned up messy data, and placed the photos on a map, letting the users explore it by place, photographer, time and theme. Making here isn’t creating something from scratch, it's organizing, connecting and presenting what already exists so that hidden patterns become visible.
 
 Machines change the scale and the kind of seeing. A neural network compares all 170,000 photos and suggests visual connections that no single person could find. Software pulls names from captions and guesses missing photographers from nearby frames. This lets users move past the famous images and find overlooked ones. But machines also add hidden decisions. A guessed location looks just as certain as a confirmed one, and similar images are judged by patterns that the computer has learned over time, without meaning. Machines speed up the making, but humans still decide what the machine is asked to do, and they are the ones that are responsible for what it gets wrong.
+
+## Attribution & AI Use
+
+- **Project studied:** [Photogrammar](https://photogrammar.org/) (Yale University and the University of Richmond)
+- **AI help:** Claude researched articles about how Photogrammar was built and drafted answers to the five questions. I rewrote the answers and the reflection in my own words.
+- **What I checked:** that the facts about the data, tools and team matched the sources below.
+- **Sources:** Arnold, Ayers, Madron, Nelson & Tilton, "Visualizing a Large Spatiotemporal Collection of Historic Photography with a Generous Interface" (arXiv, 2020); Yale DH Lab, "Photogrammar" project page; Tilton, Arnold & Leonard, "Photogrammar: Organizing Visual Culture through Geography, Text Mining, and Statistical Analysis" (DH2014 abstract).
+
+[← Back to all makes]({{ site.baseurl }}/)

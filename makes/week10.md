@@ -47,3 +47,10 @@ One thing we’d like to try is letting another person read the same pitch and m
 3.  **You decide whether to trust it.** The player chooses to **follow the AI** or **override it** and go with their gut.
 
 4.  **The reveal.** At the end, the game shows what happened to similar real businesses, or points out where the AI was overconfident, biased or just guessing.
+
+## Attribution & AI Use
+
+- **Team:** Ty Minton, Teddy Hardy and Teddy Kachris
+- **Tools:** Twine, Codex
+- **What AI generated:** Codex suggested the investor's opening question ("who would actually pay?") and the negotiation rules, and it built the Twine game. The investor in the game follows those fixed rules; no live AI model reads your pitch.
+- **What we created or decided:** the Shark Tank concept, which of Codex's suggestions to keep, playtesting, and our design and artist statements.

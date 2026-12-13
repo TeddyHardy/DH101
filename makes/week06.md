@@ -54,7 +54,9 @@ Voyant treats meaning as something measured. It believes that a word matters if 
 
 **Tools used:** Voyant Tools and Chat GPT
 
-I used these tools as I was supposed to. The reflection was written by myself without help from AI.
+**ChatGPT:** generated the rhetorical analysis of the story shown above.
+
+**Claude:** helped me interpret Voyant's collocates and draft my reflection, which I revised.
 
 
 [← Back to all makes]({{ site.baseurl }}/)

@@ -3,6 +3,7 @@ description: Critical making in Digital Humanities at Denison University.
 author: Teddy Hardy
 theme: minima
 header_pages:
+  - how-i-use-ai.md
   - accessibility.md
 exclude:
   - README.md
