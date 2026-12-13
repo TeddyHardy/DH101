@@ -7,9 +7,9 @@ title: "Make 10: AI and Labor"
 
 ## Infographic: Mineral Extraction
 
-![Infographic titled "The Labor Behind AI That Goes Unnoticed." A large orange box says 75%: the DRC share of world mined cobalt in 2024 (USGS 2025). Section 01, Extraction, DRC / Cobalt: Amnesty documented child labor and dangerous conditions in artisanal cobalt mining (2016) and forced evictions near Kolwezi (2023). Section 02, Water and Land, Chile and Argentina / Lithium: lithium brine is pumped in arid salt flats, and Indigenous communities in northern Argentina have raised concerns about water, ecosystems, land rights and consultation (OECD).]({{ site.baseurl }}/assets/images/week11/image1.png)
+![Infographic titled "The Labor Behind AI That Goes Unnoticed." A large orange box says 75%: the DRC share of world mined cobalt in 2024 (USGS 2025). Section 01, Extraction, DRC / Cobalt: Amnesty documented child labor and dangerous conditions in artisanal cobalt mining (2016) and forced evictions near Kolwezi (2023). Section 02, Water and Land, Chile and Argentina / Lithium: lithium brine is pumped in arid salt flats, and Indigenous communities in northern Argentina have raised concerns about water, ecosystems, land rights and consultation (OECD).]({{ site.baseurl }}/assets/images/week11/image1.jpg)
 
-![Second half of the infographic, "Who Controls Value?" A flow diagram goes from mine to refining to battery and hardware to data center and AI services. Ownership at the mine: Tenke Fungurume in the DRC is 80% owned by CMOC and 20% by state-owned Gécamines (IRMA). Power in processing: China handled about 78% of cobalt refining in 2024 (IEA). A blue box notes that not every chip contains cobalt. Closing question: Who does the dangerous work, and who captures the value?]({{ site.baseurl }}/assets/images/week11/image2.png)
+![Second half of the infographic, "Who Controls Value?" A flow diagram goes from mine to refining to battery and hardware to data center and AI services. Ownership at the mine: Tenke Fungurume in the DRC is 80% owned by CMOC and 20% by state-owned Gécamines (IRMA). Power in processing: China handled about 78% of cobalt refining in 2024 (IEA). A blue box notes that not every chip contains cobalt. Closing question: Who does the dangerous work, and who captures the value?]({{ site.baseurl }}/assets/images/week11/image2.jpg)
 
 ## Research Notes
 

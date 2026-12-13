@@ -7,7 +7,7 @@ title: "Make 12: Futures of AI and Humanity"
 
 1.  **My Speculative Artifact**
 
-![Speculative newspaper front page, The Northbank Register, Friday, October 18, 2047. Headline: "Council votes to reopen clinic. City AI blocks it." Subhead: A 30-day emergency rule is now in its eleventh month. A photo shows a worker outside the shuttered East Ward Night Clinic. A sidebar from the City Budget Portal reads "Council vote suspended," Directive 47-118, blocked transfer of the clinic reopening funds because the transfer would reduce ambulance reserves. Bottom: "When we give software authority in an emergency, who should have the power to take it back?"]({{ site.baseurl }}/assets/images/week13/image1.png)
+![Speculative newspaper front page, The Northbank Register, Friday, October 18, 2047. Headline: "Council votes to reopen clinic. City AI blocks it." Subhead: A 30-day emergency rule is now in its eleventh month. A photo shows a worker outside the shuttered East Ward Night Clinic. A sidebar from the City Budget Portal reads "Council vote suspended," Directive 47-118, blocked transfer of the clinic reopening funds because the transfer would reduce ambulance reserves. Bottom: "When we give software authority in an emergency, who should have the power to take it back?"]({{ site.baseurl }}/assets/images/week13/image1.jpg)
 
 2.  **Context Statement**
 

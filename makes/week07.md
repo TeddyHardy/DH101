@@ -9,7 +9,7 @@ title: "Make 6: Mapping AI's Infrastructures"
 
 **I chose to map:** Data Centers, Mining Sites, and Labor Sites
 
-![Google My Maps map of AI data centers, mining sites and labor sites]({{ site.baseurl }}/assets/images/week07/image1.png)
+![Google My Maps map of AI data centers, mining sites and labor sites]({{ site.baseurl }}/assets/images/week07/image1.jpg)
 
 **Data Centers:** Most of the data centers are in the United States, but there are also various locations across Europe, and Southeast Asia. Data Centers are built in the United States because that is where the AI companies are. Amazon, Microsoft, Google, OpenAI are all American, so these companies chose to build close to home. There is lots of cheap land in the United States. Iowa, Texas, Oregon, and Virginia have open land and cheap electricity, and some of it is renewable. They are also being built in Europe and Southeast Asia because data needs to travel physically, so a user in Singapore gets faster service from a nearby server rather than one in the United States. Cold places like Iceland and Ireland countries cool servers for free and have renewable power.
 
