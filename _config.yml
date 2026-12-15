@@ -6,8 +6,8 @@ header_pages:
   - reflections.md
   - how-i-use-ai.md
   - sustainability.md
-  - essay.md
 exclude:
+  - essay.md
   - README.md
   - LICENSE
   - ai-log/

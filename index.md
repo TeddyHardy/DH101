@@ -23,7 +23,6 @@ title: Home
 <nav class="home-links" aria-label="Site sections">
   <a href="#makes">Makes</a>
   <a href="{{ site.baseurl }}/reflections/">Reflections</a>
-  <a href="{{ site.baseurl }}/essay/">Final Essay</a>
   <a href="{{ site.baseurl }}/how-i-use-ai/">How I Use AI</a>
   <a href="{{ site.baseurl }}/sustainability/">Sustainability &amp; Ethics</a>
   <a href="{{ site.baseurl }}/accessibility/">Accessibility</a>
