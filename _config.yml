@@ -8,7 +8,6 @@ header_pages:
   - sustainability.md
   - essay.md
 exclude:
-  - _to_delete/
   - README.md
   - LICENSE
   - ai-log/
