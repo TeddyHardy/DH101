@@ -12,7 +12,7 @@ AI was part of almost every Make this semester, sometimes as the thing I was stu
 |---|---|---|
 | **ChatGPT / GPT Image** | Generating images from my photos and descriptions | Make 2 (Selfie), Make 3 (Comic), Make 4 (GIF), Make 8 (Generator), Make 12 (Newspaper) |
 | **ChatGPT (text)** | A rhetorical reading of "The Tell-Tale Heart" to compare with Voyant | Make 5 |
-| **Claude** | Researching sources, helping with writing, building data files and interactive pages, and updating this website on GitHub | Makes 1, 5, 6, 7, 8, 11 and this site |
+| **Claude** | Researching sources, helped review writing, building data files and interactive pages, and updating this website on GitHub | Makes 1, 5, 6, 7, 8, 11 and this site |
 | **Codex** | Suggesting the investor's opening question and negotiation rules, and building our Twine game | Make 9 (group project) |
 | **Grammarly** | Checking spelling and grammar | Make 6 |
 
