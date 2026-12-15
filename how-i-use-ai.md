@@ -42,7 +42,7 @@ Every Make page ends with an **Attribution** section listing tools, sources and 
 - **I decided:** the topic and focus of each Make, the prompts, which outputs to keep or reject, the final design choices, and my reflections and opinions.
 - **I checked:** facts against the original sources, AI-generated numbers against the articles they came from, and AI images against what I actually asked for.
 
-Where AI helped with my writing, I revised the text before publishing it.
+
 
 ## Limits, Bias and Ethics
 
