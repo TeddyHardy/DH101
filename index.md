@@ -76,4 +76,7 @@ title: Home
     <img src="{{ site.baseurl }}/assets/images/week13/image1.jpg" alt="Newspaper front page headline: Council votes to reopen clinic. City AI blocks it.">
     <div class="body"><div class="num">Make 12</div><h3>The Northbank Register, 2047</h3><p>A speculative front page about a city AI that won't give up emergency power.</p></div>
   </a></li>
+  <li class="make-card"><a href="{{ site.baseurl }}/makes/week14.html">
+    <div class="body"><div class="num">Reflect 14</div><h3>Being Human in the Age of AI</h3><p>My answer to the final question: what does it mean to be human in the age of AI?</p></div>
+  </a></li>
 </ul>
